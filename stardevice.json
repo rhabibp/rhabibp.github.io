@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "panels": [
+    {
+      "url": "https://devices.moremotion.stream/remote",
+      "priority": 1
+    },
+    {
+      "url": "https://your-backup-domain.example/remote",
+      "priority": 2
+    }
+  ]
+}
