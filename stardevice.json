@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "panels": [
     {
-      "url": "https://devices.moremotion.stream/remote",
+      "url": "https://starteq.xyz/remote",
       "priority": 1
     },
     {
-      "url": "https://starteq.xyz/remote",
+      "url": "https://devices.moremotion.stream/remote",
       "priority": 2
     }
   ]
